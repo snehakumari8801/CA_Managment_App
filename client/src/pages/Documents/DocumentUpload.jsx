@@ -85,6 +85,7 @@ function DocumentUpload() {
             >
               Upload
             </button>
+            <button>Delete</button>
 
           </div>
 
